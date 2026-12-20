@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 30 · [learning](https://github.com/ml-engineering-curriculum/senior-ml-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/senior-ml-engineer-solutions)
 
-_Generated 2026-12-06 by `aicg org completeness`._
+_Generated 2026-12-20 by `aicg org completeness`._
 
 **Overall: 100%**
 
@@ -18,8 +18,8 @@ _Generated 2026-12-06 by `aicg org completeness`._
 | `mod-301-senior-ml-role-scope` | ✅ Complete | 12,159 | 5 | 3 | — | 3/3 |
 | `mod-302-ml-systems-architecture` | ✅ Complete | 20,043 | 6 | 4 | — | 4/4 |
 | `mod-303-advanced-modeling` | ✅ Complete | 24,151 | 8 | 4 | — | 4/4 |
-| `mod-304-production-llm-integration` | ✅ Complete | 27,845 | 6 | 4 | — | 4/4 |
-| `mod-305-advanced-evaluation` | ✅ Complete | 22,362 | 5 | 4 | — | 4/4 |
+| `mod-304-production-llm-integration` | ✅ Complete | 27,804 | 6 | 4 | — | 4/4 |
+| `mod-305-advanced-evaluation` | ✅ Complete | 22,329 | 5 | 4 | — | 4/4 |
 | `mod-306-experimentation-at-scale` | ✅ Complete | 23,589 | 5 | 4 | — | 4/4 |
 | `mod-307-ml-reliability-slos` | ✅ Complete | 28,471 | 5 | 4 | — | 4/4 |
 | `mod-308-platform-collaboration` | ✅ Complete | 24,754 | 4 | 3 | — | 3/3 |
